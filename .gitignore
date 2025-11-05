@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+*.egg-info/
+dist/
+build/
+
+# Environments
+venv/
+.env
+.env.*
+
+# IDEs and tools
+.vscode/
+.idea/
+
+# Logs
+*.log
